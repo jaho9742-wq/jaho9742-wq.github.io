@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "generated": "re-encoded RGB outputs",
+  "assets": [
+    {
+      "name": "facade_before_full.jpg",
+      "role": "hero facade before",
+      "width": 1600,
+      "height": 900,
+      "bytes": 268342,
+      "sha256": "eba7b6ac532801030578b00bd7a9e4befe3673cca0a506d0e46f631f2a64f107"
+    },
+    {
+      "name": "facade_before_thumb.jpg",
+      "role": "hero facade before thumbnail",
+      "width": 800,
+      "height": 450,
+      "bytes": 71348,
+      "sha256": "da5a022e945ca0278bf27d85d443886edb500326f1cf5902cc5c71c1e00d7aef"
+    },
+    {
+      "name": "facade_after_full.jpg",
+      "role": "hero facade after",
+      "width": 1600,
+      "height": 900,
+      "bytes": 296675,
+      "sha256": "51bc065f32b5a550281847bb2947ea395ced275d74589924254916ceb030d3fc"
+    },
+    {
+      "name": "facade_after_thumb.jpg",
+      "role": "hero facade after thumbnail",
+      "width": 800,
+      "height": 450,
+      "bytes": 75388,
+      "sha256": "d56fdb258ccb1e3a21911a1d97955e0c0b218aa078d589a09a123beb7e5c158d"
+    },
+    {
+      "name": "stage_01_sketch.jpg",
+      "role": "measured sketch",
+      "width": 1124,
+      "height": 1870,
+      "bytes": 185951,
+      "sha256": "711d615cb31b786a83126a1c71f117afd51bb8df50b40ece6ba6ad351c52901c"
+    },
+    {
+      "name": "stage_02_cad.jpg",
+      "role": "CAD preview",
+      "width": 2400,
+      "height": 1697,
+      "bytes": 269976,
+      "sha256": "9790ce1f8fe09110830206ccd10946ab13d6d0991491ea598cc6cf645b9127ea"
+    },
+    {
+      "name": "ff-01.jpg",
+      "role": "CAD preview",
+      "width": 2400,
+      "height": 1696,
+      "bytes": 369258,
+      "sha256": "c06b5d7dc74adbdaba4443bbfbe08d8f7b4d4a8c8f97170e31f393d1b078a5a8"
+    },
+    {
+      "name": "em-01.jpg",
+      "role": "CAD preview",
+      "width": 2400,
+      "height": 1696,
+      "bytes": 365749,
+      "sha256": "7247d151972fa00ba1e5f5c03460c205a427ef10f0df7c21c42bed22591f5115"
+    },
+    {
+      "name": "ie-01.jpg",
+      "role": "CAD preview",
+      "width": 2400,
+      "height": 1696,
+      "bytes": 397112,
+      "sha256": "9a050c9cfc4238b84a042b5d57e4f1fd0ff6de5dadd5887a2e12f1d5fceefe0b"
+    },
+    {
+      "name": "ie-03.jpg",
+      "role": "CAD preview",
+      "width": 2400,
+      "height": 1697,
+      "bytes": 291001,
+      "sha256": "3aa4b08d64476a62de777705cb614aae9172291c3c15b9224552134725c80ba3"
+    },
+    {
+      "name": "ie-04.jpg",
+      "role": "CAD preview",
+      "width": 2400,
+      "height": 1696,
+      "bytes": 361236,
+      "sha256": "9c38443049b07573eb088eac89bfa3dd7720f862b5da3cbc9f80e75b38831162"
+    },
+    {
+      "name": "dr-01.jpg",
+      "role": "CAD preview",
+      "width": 2400,
+      "height": 1697,
+      "bytes": 305734,
+      "sha256": "b90aa7fc802488abd0fae24d7ccd199f2b09765e32ff1ebe83809441c737f385"
+    },
+    {
+      "name": "ds-02.jpg",
+      "role": "CAD preview",
+      "width": 2400,
+      "height": 1697,
+      "bytes": 339511,
+      "sha256": "833432c0d28d45433fe0954eb65e7ca504c00b7cf49ba1faecd3c2c89ca721b4"
+    },
+    {
+      "name": "ds-04.jpg",
+      "role": "CAD preview",
+      "width": 2400,
+      "height": 1697,
+      "bytes": 280394,
+      "sha256": "cef4140b4172c4d71fdb4abc1e17a5ef770aa5e3567e886df95feb856cdb5234"
+    },
+    {
+      "name": "stage_03_model_front.jpg",
+      "role": "restaurant study",
+      "width": 1440,
+      "height": 810,
+      "bytes": 77857,
+      "sha256": "3976acd2b0512cdb0a136226cde8d5da69efc7f28cfa887b9f76ef890764a2b4"
+    },
+    {
+      "name": "stage_04_flagship.jpg",
+      "role": "restaurant study",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 268932,
+      "sha256": "0c8afba6349735110775f09f168b985a2ea3aab6f3f968b34626f2e84e9c86e1"
+    },
+    {
+      "name": "stage_04_matrix.jpg",
+      "role": "restaurant study",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 250045,
+      "sha256": "ee933916aeade215895e8f17458445fb33f18dc031b579d37190124a9da26f10"
+    },
+    {
+      "name": "stage_05_backbar.jpg",
+      "role": "restaurant study",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 269170,
+      "sha256": "ef8dfb63a21facd7011ad5a18ab3967ef826bb9c35fcd4c32ed788ad1f1b05e3"
+    },
+    {
+      "name": "stage_05_bar_detail.jpg",
+      "role": "restaurant study",
+      "width": 1500,
+      "height": 844,
+      "bytes": 262255,
+      "sha256": "505a360b28a834106c2171945976d97aed75593a54d94fa15d30e1ad855ae941"
+    },
+    {
+      "name": "stage_03_model_room.jpg",
+      "role": "white model",
+      "width": 1500,
+      "height": 844,
+      "bytes": 49275,
+      "sha256": "bf8a5302df8f522d1ac166230544639e1532dbe9c49b23cd5d9bc80b330181ee"
+    },
+    {
+      "name": "south_fireplace.jpg",
+      "role": "tea room",
+      "width": 1500,
+      "height": 844,
+      "bytes": 253813,
+      "sha256": "748c6d8710462df4deb1b6c0dac47dd059c34c4663032d4d202973d7eb8507d5"
+    },
+    {
+      "name": "north_bar.jpg",
+      "role": "tea room",
+      "width": 1500,
+      "height": 911,
+      "bytes": 239250,
+      "sha256": "59bb70635236f730a36d648e6782f1c8ab9fa96d03e20ce85952a13456d675ad"
+    },
+    {
+      "name": "bar_detail.jpg",
+      "role": "tea room",
+      "width": 1050,
+      "height": 1400,
+      "bytes": 298234,
+      "sha256": "51327614d55462a4d29c8c2582d04ee1bfcf9aa89d545528ffdd6de4c8efcade"
+    }
+  ],
+  "budgets": {
+    "full_bytes": 600000,
+    "thumb_bytes": 180000,
+    "bundle_bytes": 6000000
+  }
+}

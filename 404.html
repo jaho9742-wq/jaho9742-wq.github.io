@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>页面未找到 · 澜舟</title>
+<style>
+body { margin: 14vh 10vw; color: #F3F4F6; background: #090A0D; }
+a { display: inline-block; line-height: 48px; color: inherit; }
+</style>
+<h1>404　页面未找到</h1>
+<a href="/#p/1">← 返回个人主页</a>
+<script>
+  // The production site owns the root. Only probe subpath mounts on other hosts.
+  async function checkMount() {
+    if (location.hostname === 'jaho9742-wq.github.io') return;
+    const [, segment, rest] = location.pathname.split('/');
+    const repo = decodeURIComponent(segment);
+    if (!repo || rest === undefined || /[\\/?#]/.test(repo) || repo === '.' || repo === '..') return;
+    const base = '/' + encodeURIComponent(repo) + '/';
+    const response = await fetch(base + 'index.html', { method: 'HEAD', redirect: 'error' });
+    if (response.status === 200) document.querySelector('a').href = base + '#p/1';
+  }
+  checkMount().catch(() => {}); // Invalid escapes or failed probes keep the root link.
+</script>
+</html>

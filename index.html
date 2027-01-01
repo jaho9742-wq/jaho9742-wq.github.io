@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090A0D">
+  <meta name="description" content="澜舟在杭州的空间设计实践，记录从现场量房、AI 辅助推演到施工复核的判断。">
+  <title>澜舟 LANZHOU · 空间设计与 AI 工作流</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/styles/tokens.css">
+  <link rel="stylesheet" href="./src/styles/layout.css">
+  <script type="module" src="./src/ui/main.mjs"></script>
+</head>
+<body>
+  <div id="deck">
+    <header class="mast frame">
+      <a class="brand" href="#p/1">LANZHOU · 澜舟</a>
+      <nav id="chapters" aria-label="章节">
+        <a href="#p/1">介绍</a><a href="#p/2">案例</a><a href="#p/3">流程</a><a href="#p/4">视频</a><a href="#p/5">联系</a>
+      </nav>
+      <button type="button" id="menu" aria-haspopup="dialog" aria-controls="drawer">目录</button>
+      <a class="resume" href="./resume.html"><span>一页</span>简历</a>
+    </header>
+    <main id="pages">
+      <section class="page intro split frame" id="p1">
+        <div>
+          <p class="kicker">LANZHOU · 澜舟 · 杭州</p>
+          <h1 tabindex="-1">做过 3 年真实空间设计，<br>现在把设计判断<br>串成 AI 工作流。</h1>
+          <p>环境设计本科，25 岁，在杭州有 3 年餐饮、茶室、住宅与展陈的一线室内落地经验。</p>
+          <p>我把三年现场积累的经验用在 AI 辅助设计里：从量房、方案推演到施工复核，重点是判断哪些地方可以快，哪些地方必须停下来检查。</p>
+          <ul class="facts"><li>杭州 · 25 岁</li><li>3 年室内落地</li><li>AI 流程与企业带教</li></ul>
+          <div class="actions"><a class="primary" href="#p/2">看实际案例 →</a><a class="quiet" href="./resume.html">一页 A4 简历</a></div>
+        </div>
+        <figure class="hero">
+          <img data-src="./assets/south_fireplace.jpg" alt="地下茶室南墙的壁炉、长桌和沙发" width="1500" height="844" fetchpriority="high">
+          <figcaption>地下茶室 · 设计效果图（已脱敏）</figcaption>
+        </figure>
+      </section>
+      <section class="page frame selected" id="p2" hidden>
+        <p class="kicker">02 / SELECTED CASES</p>
+        <h2 tabindex="-1">实际做过的空间与项目</h2>
+        <p>这里只放概要，点击进入完整过程、对照图面与复盘。</p>
+        <div class="covers">
+          <a id="catering-card" href="#case/catering">
+            <img data-src="./assets/stage_04_flagship.jpg" width="1500" height="1000" alt="标杆门店客区">
+            <h3><b>01</b> 连锁餐饮标杆门店 · 全流程与企业交付</h3>
+            <p>从手绘量房、白模锁骨架到施工级精模与交接，并带教企业团队 2 天实操跑通。</p>
+          </a>
+          <a id="tea-card" href="#case/tea-room">
+            <img data-src="./assets/north_bar.jpg" width="1500" height="911" alt="地下茶室北墙水吧">
+            <h3><b>02</b> 地下茶室 · 设计效果图与工程防错复盘</h3>
+            <p>先查硬伤再做重活——用真实复盘讲清“效果图好看”和“现场能施工”之间的差距。</p>
+          </a>
+        </div>
+        <a class="index" id="spaces-card" href="#case/spaces"><b>03</b> 过往商业与人居空间 · 3 年设计积累</a>
+      </section>
+      <section class="page frame" id="p3" hidden>
+        <p class="kicker">03 / WORKFLOW THINKING</p>
+        <h2 tabindex="-1">它只是一套流程：<span>把设计判断放进每个环节。</span></h2>
+        <div class="workflow">
+          <div id="steps" class="choices" role="group" aria-label="设计判断"></div>
+          <article aria-live="polite">
+            <h3 id="question"></h3><p id="answer"></p>
+            <a id="evidence" class="text-link"></a>
+            <p class="note" id="tools"></p>
+          </article>
+        </div>
+      </section>
+      <section class="page frame" id="p4" hidden>
+        <p class="kicker">04 / VIDEOS</p>
+        <h2 tabindex="-1">视频实录</h2>
+        <p>点击直达我在抖音发布的真实项目流程记录。</p>
+        <div id="videos"></div>
+      </section>
+      <section class="page frame" id="p5" hidden>
+        <p class="kicker">05 / CONTACT &amp; RESUME</p>
+        <h2 tabindex="-1">聊聊合作或杭州机会</h2>
+        <div class="contact split">
+          <div>
+            <h3>杭州 · 空间设计 AI 工作流 / 设计工具实践 / 企业 AI 落地交付</h3>
+            <p>澜舟 LANZHOU · 25 岁 · 环境设计本科 · 3 年室内落地</p>
+            <p id="contact"></p>
+            <button type="button" id="copy-contact" class="quiet" hidden>复制联系方式</button>
+            <p class="feedback" role="status"></p>
+          </div>
+          <article class="folio">
+            <p class="note">LANZHOU　/　01　A4</p>
+            <h3>澜舟 · 一页简历</h3>
+            <p>核心能力　/　代表经历　/　求职方向</p>
+            <div class="actions"><a class="primary" href="./resume.html">查看并导出 A4 简历 →</a><a class="quiet" href="#p/1">回到第 1 页 ↑</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="frame">
+      <button id="prev" type="button">← 上一页</button>
+      <span aria-live="polite"><strong id="number">01</strong> / 05</span>
+      <button id="next" type="button">下一页 →</button>
+    </footer>
+  </div>
+
+  <dialog id="drawer" aria-label="目录">
+    <button type="button" class="close">关闭 ×</button>
+    <nav aria-label="章节目录"></nav>
+  </dialog>
+  <template id="video-card">
+    <article class="video split">
+      <a class="poster" target="_blank" rel="noopener noreferrer" aria-label="打开抖音观看视频">
+        <img width="1500" height="844" alt="茶空间壁炉与长桌">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M26 20L44 32L26 44Z"/></svg>
+        <span>抖音 · 视频实录</span>
+      </a>
+      <div>
+        <h3></h3><p class="summary"></p><p class="note"></p>
+        <div class="actions">
+          <a class="primary" target="_blank" rel="noopener noreferrer">打开抖音观看 ↗</a>
+          <button type="button" class="quiet">复制视频链接</button>
+        </div>
+        <p class="feedback" role="status"></p>
+        <a class="text-link related" href="#case/tea-room">查看地下茶室案例 →</a>
+      </div>
+    </article>
+  </template>
+
+  <main id="reader" hidden>
+    <header class="frame"><button type="button" id="back">← 返回</button><span class="note">LANZHOU　/　澜舟</span></header>
+    <article id="story" class="frame"></article>
+  </main>
+  <template id="catering">
+    <p class="kicker">01 / 连锁餐饮标杆门店</p>
+    <h2 tabindex="-1">全流程与企业交付</h2>
+    <p>西安某连锁餐饮品牌 · 从量房手绘到团队交接</p>
+    <section class="stages">
+      <div class="choices" role="group" aria-label="六阶段空间演进"></div>
+      <div><div class="gallery"></div><p class="caption" aria-live="polite"></p></div>
+    </section>
+    <section>
+      <h3>门头右门玻璃对齐对比</h3>
+      <p>真实项目 · 案例回放 · 锁定门框与邻铺轮廓，重点重绘玻璃透视内景并逐边核对左窗下沿等受影响区；细小立体字与书法横匾按工作流经验规则交由人工 PS 矢量收口。</p>
+      <div class="facade">
+        <img src="./assets/facade_before_full.jpg" srcset="./assets/facade_before_thumb.jpg 800w, ./assets/facade_before_full.jpg 1600w" sizes="(max-width: 940px) 90vw, 840px" loading="lazy" alt="调整前">
+        <img src="./assets/facade_after_full.jpg" srcset="./assets/facade_after_thumb.jpg 800w, ./assets/facade_after_full.jpg 1600w" sizes="(max-width: 940px) 90vw, 840px" loading="lazy" alt="调整后">
+        <input type="range" aria-label="门头对比分界" min="0" max="100" value="50">
+      </div>
+      <div class="compare"><span>左 · 调整前　/　右 · 调整后</span><button type="button" class="quiet" aria-pressed="false">透明叠合</button></div>
+    </section>
+    <details>
+      <summary>交付与精模实测记录</summary>
+      <p>2 天 3 段式线下实战 · 31 页 V5 教材 · 15 处实操节点 · 37 项含 14 项红线验收清单</p>
+      <p>V15 精模　5,663 节点 · 192 全闭合单件 Group · 组轴心偏差 0.000000 mm · 62 项原有引用位图 0 丢失</p>
+      <p>台面 8 孔射线贯通 40/40 与 32/32 · 柜门/暗门 0–90° 单件逐度旋转包络 0 碰撞（不含多人同时操作、对向门同开及厂商专有五金）。</p>
+    </details>
+  </template>
+  <template id="tea-room">
+    <p class="kicker">02 / 地下茶室</p>
+    <h2 tabindex="-1">设计效果图与工程防错复盘</h2>
+    <section class="gallery"></section>
+    <section>
+      <h3>V4.1 双模型总审　5.0 / 10</h3>
+      <p>尺寸链数学闭合 ≠ 现场可施工安装。</p>
+      <p>D-01　V3 平面画反已修，V4.1 的 IE-04 与 DR-01 明合页方向相反。</p>
+      <p>D-02　DR-01 与 DS-04 门扇顶标高复盘差异 21 mm。</p>
+      <div class="actions" id="review"></div>
+    </section>
+    <section>
+      <h3>水吧变更联动检查</h3>
+      <p>依据原图基线构造的模拟变更回放，非自动几何重算。</p>
+      <div class="choices" role="group" aria-label="变更回放"></div>
+      <p id="impact" aria-live="polite"></p>
+      <div class="actions" id="drawings"></div>
+      <p id="boundary"></p>
+    </section>
+  </template>
+  <template id="spaces">
+    <p class="kicker">03 / 过往商业与人居空间</p>
+    <h2 tabindex="-1">3 年设计积累</h2>
+    <h3>餐饮门店与地下茶室的空间细节</h3>
+    <section class="gallery"></section>
+    <section>
+      <p class="note">上方为前述两个已脱敏项目的空间细节合集。下方为 3 年过往商业项目文字履历，原版作品集 PDF 可在面试现场或通过定向邮件提供。</p>
+      <h3>过往商业项目文字履历</h3>
+      <dl>
+        <dt>高端住宅</dt><dd>杭州高端别墅住宅</dd>
+        <dt>茶室空间</dt><dd>杭州文创园茶室</dd>
+        <dt>饮食文化博物馆</dt><dd>苏州餐饮文化空间</dd>
+        <dt>博物馆展陈</dt><dd>杭州主题展陈空间</dd>
+      </dl>
+    </section>
+  </template>
+  <dialog id="lightbox" aria-labelledby="photo-title">
+    <div class="viewer">
+      <header><span id="photo-title"></span><button type="button" class="close">关闭 ×</button></header>
+      <div id="canvas"><img draggable="false" alt=""></div>
+      <div class="zoom">
+        <button type="button" id="out" aria-label="缩小">−</button>
+        <button type="button" id="reset" aria-label="复位">100%</button>
+        <button type="button" id="in" aria-label="放大">＋</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

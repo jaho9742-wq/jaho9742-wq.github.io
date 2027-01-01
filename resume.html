@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>澜舟 · 一页标准 A4 简历</title>
+  <style>
+    @page { size: A4; margin: 10mm; }
+    :root { color: #111; background: #fff; font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+    * { box-sizing: border-box; }
+    body { max-width: 190mm; margin: 0 auto; padding: 10mm; background: #fff; color: #111; font-size: 10pt; line-height: 1.38; }
+    .resume-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 6mm; padding-bottom: 3mm; border-bottom: 1px solid #ccc; }
+    .resume-toolbar a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-underline-offset: 3px; }
+    .resume-toolbar button { min-height: 44px; padding: 0 12px; border: 1px solid currentColor; border-radius: 6px; background: #fff; color: inherit; font: inherit; cursor: pointer; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: 25pt; letter-spacing: -.05em; }
+    h2 { margin-top: 5mm; padding-bottom: 1.5mm; border-bottom: 1px solid #111; font-size: 12pt; letter-spacing: .04em; }
+    h3 { font-size: 10.8pt; }
+    .top { display: flex; justify-content: space-between; align-items: end; gap: 16mm; }
+    .role { margin-top: 2mm; color: #555; font-size: 11pt; }
+    .contact { text-align: right; color: #333; font-size: 9pt; line-height: 1.6; }
+    .summary { margin-top: 4mm; font-size: 10.5pt; }
+    .grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 7mm; }
+    ul { margin: 2mm 0 0; padding-left: 5mm; }
+    li { margin: 1mm 0; }
+    .item { margin-top: 3mm; }
+    .meta { color: #555; font-size: 9pt; }
+    .skills { display: flex; flex-wrap: wrap; gap: 2mm; margin-top: 2mm; }
+    .skills span { padding: 1mm 2mm; border: 1px solid #888; border-radius: 999px; font-size: 8.5pt; }
+    .print-note { margin-top: 5mm; padding: 2mm 3mm; border: 1px solid #aaa; color: #555; font-size: 8.5pt; }
+    @media screen and (max-width: 650px) { body { padding: 20px; } .top { flex-wrap: wrap; gap: 10px; } .contact { text-align: left; } .grid { grid-template-columns: 1fr; gap: 0; } }
+    @media print {
+      .resume-toolbar, .print-note { display: none; }
+      body { padding: 0; }
+      h2 { margin-top: 4mm; }
+      .item { margin-top: 2.5mm; }
+      section, .item { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="resume-toolbar" aria-label="简历操作">
+    <a href="./index.html">← 返回个人主页</a>
+    <button type="button" id="print-resume">打印 / 导出 PDF</button>
+  </nav>
+  <header class="top"><div><h1>澜舟 LANZHOU</h1><p class="role">空间设计 · AI 工作流 · 企业交付</p></div><div class="contact">杭州 · 25 岁<br>电话 / 微信 / 邮箱：[待填]</div></header>
+  <p class="summary">环境设计本科，3 年室内落地经验。我把量房、方案推演和施工复核中的判断串成 AI 辅助流程，明确哪些细节要交给人工收口。</p>
+  <section><h2>核心能力</h2><div class="grid"><div><div class="item"><h3>空间设计与落地</h3><ul><li>现场量房、平面与立面推演、材料与动线复核</li><li>门头、客区、吧台和节点的施工级表达</li></ul></div><div class="item"><h3>AI 工作流与复核</h3><ul><li>约束拆解、案例回放、影响图纸索引</li><li>AI 生成边界与人工 PS 矢量收口规则（工作流经验分界）</li></ul></div></div><div><div class="item"><h3>工具栈</h3><div class="skills"><span>3ds Max</span><span>CAD</span><span>Photoshop</span><span>AI Workflow</span><span>QA</span></div></div><div class="item"><h3>交付习惯</h3><ul><li>先查硬伤，再做重活</li><li>隔离目录独立盲审</li></ul></div></div></div></section>
+  <section><h2>代表经历</h2><div class="item"><h3>跨省商业空间交付</h3><p class="meta">从手绘到施工级精模 · 真实项目案例回放</p><ul><li>拆分六阶段空间演进，保留原始结构 CAD 预览、精模指标与交付边界。</li><li>V15 精模实测 5,663 节点，192 全闭合单件 Group，组轴心偏差 0.000000 mm，62 项原有引用位图（0 丢失）。</li><li>台面 8 孔射线贯通 40/40 与 32/32。柜门/暗门 0–90° 单件逐度旋转包络 0 碰撞（不含多人同时操作、对向门同开及厂商专有五金）。</li><li>开展 2 天 3 段式实战，交付 31 页 V5 教材、15 处实操节点与单页 A4 速查卡。完成 37 项独立实操验收清单，含 14 项一票否决红线。</li></ul></div><div class="item"><h3>地下茶室工程防错切片</h3><p class="meta">变更影响索引 · 脱敏 CAD 复盘</p><ul><li>V4.1 双模型总审 5.0 / 10。复查明合页方向冲突与门扇顶标高 21 mm 差异。</li><li>对照 6 个图号模拟水吧变更。原始净距 102 mm，向固定门洞移动 300 mm 将冲突约 198 mm。EM-23 修正后 L1 偏差 0 mm 仅指排水点位，综合可行性仍须 L4 人工复核签字。</li></ul></div><div class="item"><h3>商业空间审美与落地</h3><p class="meta">餐饮、茶室、住宅与展陈空间</p><ul><li>持续积累真实图面，以材料、尺度、动线和运营视角完成空间表达。</li></ul></div></section>
+  <section><h2>求职方向</h2><p>杭州 · 空间设计 AI 工作流 / 设计工具实践 / 企业 AI 落地交付</p></section>
+  <p class="print-note">请在浏览器打印设置中取消页眉和页脚，再导出标准 A4 PDF。</p>
+  <script>
+    document.getElementById('print-resume').addEventListener('click', () => window.print());
+  </script>
+</body>
+</html>
